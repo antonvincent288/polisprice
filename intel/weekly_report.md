@@ -1,23 +1,7 @@
-# Еженедельный свод разведки — 2026-12-02
+# Еженедельный свод разведки — 2026-12-03
 
-Файлов за 7 дней: 24 | находок всего: 29
-Дедуп-реестр: devto: 36, hn: 12, npm: 19, repos: 989, rss: 117
-
-## recon_2026-11-27.md
-# Разведка 2026-11-27
-
-## Прогон 16:57 UTC
-
-### dev.to
-
-- 3♥ [How to Make Images More Likely to Surface in ChatGPT and Google AI Answers](https://dev.to/alifar/how-to-make-images-more-likely-to-surface-in-chatgpt-and-google-ai-answers-10p9) · dev.to
-
-### SEO-хаб
-
-- [Переход на сертификаты Минцифры: последствия для SEO, трафика и продаж](https://habr.com/ru/articles/1113170/?utm_campaign=1113170&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-- [Как проверить, видят ли боты нейросетей текст сайта, и найти техническую блокировку](https://habr.com/ru/articles/1112806/?utm_campaign=1112806&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 25 | находок всего: 30
+Дедуп-реестр: devto: 39, hn: 12, npm: 19, repos: 1022, rss: 119
 
 ## recon_2026-11-28.md
 # Разведка 2026-11-28
@@ -45,5 +29,22 @@
 - [Как устроен «вечный SEO переезд» казино и зачем ему canonical и hreflang?](https://habr.com/ru/articles/1114668/?utm_campaign=1114668&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 - [GEO без иллюзий: техническая база, без которой нейросеть не прочитает сайт](https://habr.com/ru/companies/first/articles/1112798/?utm_campaign=1112798&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 - [Двуязычный статический каталог на Astro 7: один источник маршрутов для SEO, Satori OG, llms.txt и строгого CSP с SHA-256](https://habr.com/ru/articles/1114240/?utm_campaign=1114240&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-03.md
+# Разведка 2026-12-03
+
+## Прогон 08:07 UTC
+
+### dev.to
+
+- 6♥ [How to Make Your Website Agent Ready: What to Do Now and What to Track](https://dev.to/abhaygawade/how-to-make-your-website-agent-ready-what-to-do-now-and-what-to-track-1kl0) · dev.to
+- 6♥ [How to Validate JSON-LD Schema Before Deployment](https://dev.to/seoglintofficial/how-to-validate-json-ld-schema-before-deployment-39e2) · dev.to
+- 1♥ [Cross-posting to dev.to, Hashnode and Medium with a canonical URL](https://dev.to/mohamedgado/cross-posting-to-devto-hashnode-and-medium-with-a-canonical-url-44pj) · dev.to
+
+### SEO-хаб
+
+- [Нейросети съедают выдачу. Что я вижу как SEO-шник и что с этим делать](https://habr.com/ru/articles/1114920/?utm_campaign=1114920&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 
