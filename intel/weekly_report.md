@@ -1,18 +1,7 @@
-# Еженедельный свод разведки — 2026-12-03
+# Еженедельный свод разведки — 2026-12-04
 
-Файлов за 7 дней: 25 | находок всего: 30
-Дедуп-реестр: devto: 39, hn: 12, npm: 19, repos: 1022, rss: 119
-
-## recon_2026-11-28.md
-# Разведка 2026-11-28
-
-## Прогон 15:48 UTC
-
-### SEO-хаб
-
-- [Нейросети всё чаще ссылаются на YouTube — где лежит ответ: в заголовке, описании, субтитрах или под видео?](https://habr.com/ru/articles/1113554/?utm_campaign=1113554&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 26 | находок всего: 32
+Дедуп-реестр: devto: 43, hn: 12, npm: 20, repos: 1055, rss: 125
 
 ## recon_2026-12-02.md
 # Разведка 2026-12-02
@@ -48,3 +37,23 @@
 - [Нейросети съедают выдачу. Что я вижу как SEO-шник и что с этим делать](https://habr.com/ru/articles/1114920/?utm_campaign=1114920&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 
+
+## recon_2026-12-04.md
+# Разведка 2026-12-04
+
+## Прогон 15:17 UTC
+
+### GitHub
+
+- ★17 [BoxLab-Ltd/yandex-metrica-mcp](https://github.com/BoxLab-Ltd/yandex-metrica-mcp) — MCP server for Yandex Metrica — query your web analytics in plain language from Claude, Cursor, and other AI agents. Sec · GitHub
+
+### прочее
+
+- npm: [@nexpress/plugin-seo-audit](https://www.npmjs.com/package/@nexpress/plugin-seo-audit) — SEO audit plugin for NexPress — page-level SEO checks in the admin.
+
+### dev.to
+
+- 8♥ [Non Liquet: Building an Auditor That Admits What It Can't See](https://dev.to/kenwalger/non-liquet-building-an-auditor-that-admits-what-it-cant-see-2pki) · dev.to
+- 2♥ [Why my Next.js blog posts weren't getting indexed](https://dev.to/carlosjcastrog/why-my-nextjs-blog-posts-werent-getting-indexed-4bgc) · dev.to
+- 4♥ [Serving Markdown to AI crawlers on WordPress: 10,000 requests and 60 human visits later](https://dev.to/ahmed-abdelhamed/serving-markdown-to-ai-crawlers-on-wordpress-10000-requests-and-60-human-visits-later-7bb) · dev.to
+- 2♥ [I built a Windows app that audits any website with 100+ checks (and scored my own site 84/100)](https://dev.to/bhavin-allinonetools/i-built-a-windows-app-that-audits-any-website-with
