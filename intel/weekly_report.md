@@ -1,24 +1,7 @@
-# Еженедельный свод разведки — 2026-12-05
+# Еженедельный свод разведки — 2026-12-06
 
-Файлов за 7 дней: 27 | находок всего: 33
-Дедуп-реестр: devto: 43, hn: 12, npm: 20, repos: 1088, rss: 131
-
-## recon_2026-12-03.md
-# Разведка 2026-12-03
-
-## Прогон 08:07 UTC
-
-### dev.to
-
-- 6♥ [How to Make Your Website Agent Ready: What to Do Now and What to Track](https://dev.to/abhaygawade/how-to-make-your-website-agent-ready-what-to-do-now-and-what-to-track-1kl0) · dev.to
-- 6♥ [How to Validate JSON-LD Schema Before Deployment](https://dev.to/seoglintofficial/how-to-validate-json-ld-schema-before-deployment-39e2) · dev.to
-- 1♥ [Cross-posting to dev.to, Hashnode and Medium with a canonical URL](https://dev.to/mohamedgado/cross-posting-to-devto-hashnode-and-medium-with-a-canonical-url-44pj) · dev.to
-
-### SEO-хаб
-
-- [Нейросети съедают выдачу. Что я вижу как SEO-шник и что с этим делать](https://habr.com/ru/articles/1114920/?utm_campaign=1114920&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 28 | находок всего: 34
+Дедуп-реестр: devto: 45, hn: 12, npm: 20, repos: 1121, rss: 135
 
 ## recon_2026-12-04.md
 # Разведка 2026-12-04
@@ -48,5 +31,21 @@
 ### SEO-хаб
 
 - [Как проверить сайт для нейросетей: что исправлять по правилам OpenAI, Google и Яндекса](https://habr.com/ru/articles/1116154/?utm_campaign=1116154&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-06.md
+# Разведка 2026-12-06
+
+## Прогон 15:57 UTC
+
+### dev.to
+
+- 1♥ [My Game Site Had a Shadow Copy Google Was Indexing Instead — Two Canonical Bugs That Cost Me a Month](https://dev.to/zhengchuangpeng/my-game-site-had-a-shadow-copy-google-was-indexing-instead-two-canonical-bugs-that-cost-me-a-month-3b3c) · dev.to
+- 0♥ [How Scraper Traffic Distorted Google Search Console Average Position on November 28](https://dev.to/alifar/how-scraper-traffic-distorted-google-search-console-average-position-on-november-28-4776) · dev.to
+
+### SEO-хаб
+
+- [Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться](https://habr.com/ru/articles/1116410/?utm_campaign=1116410&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 
