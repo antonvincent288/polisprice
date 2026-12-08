@@ -1,18 +1,7 @@
-# Еженедельный свод разведки — 2026-12-07
+# Еженедельный свод разведки — 2026-12-08
 
-Файлов за 7 дней: 29 | находок всего: 35
-Дедуп-реестр: devto: 46, hn: 12, npm: 20, repos: 1154, rss: 139
-
-## recon_2026-12-05.md
-# Разведка 2026-12-05
-
-## Прогон 15:55 UTC
-
-### SEO-хаб
-
-- [Как проверить сайт для нейросетей: что исправлять по правилам OpenAI, Google и Яндекса](https://habr.com/ru/articles/1116154/?utm_campaign=1116154&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 30 | находок всего: 36
+Дедуп-реестр: devto: 47, hn: 12, npm: 20, repos: 1186, rss: 140
 
 ## recon_2026-12-06.md
 # Разведка 2026-12-06
@@ -46,5 +35,20 @@
 ### SEO-хаб
 
 - [А сэкономил ли я на нейросетях? Разбор стоимости создания SaaS приложения](https://habr.com/ru/articles/1116462/?utm_campaign=1116462&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-08.md
+# Разведка 2026-12-08
+
+## Прогон 19:00 UTC
+
+### dev.to
+
+- 1♥ [OpenAI’s ChatGPT Business Hub Gives SMBs Control, Not Guaranteed Visibility](https://dev.to/alifar/openais-chatgpt-business-hub-gives-smbs-control-not-guaranteed-visibility-22gi) · dev.to
+
+### SEO-хаб
+
+- [GEO без иллюзий: какой текст цитируют нейросети и как измерить результат](https://habr.com/ru/companies/first/articles/1116832/?utm_campaign=1116832&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 
