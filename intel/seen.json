@@ -1218,6 +1218,39 @@
   "vkamenar/implib-sdk",
   "landy22granatt/Kumpulan-Script-Termux",
   "seo-skills/seo-audit-skill",
+  "betterlytics/betterlytics",
+  "izak-fisher/generative-engine-optimization-tools",
+  "yaojingang/GEORank",
+  "ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool",
+  "DavidHuji/Awesome-GEO",
+  "luka2chat/awesome-geo",
+  "seo-skills/seo-audit-skill",
+  "viasite/site-audit-seo",
+  "kemalai/FreeCrawl-SEO-Tool",
+  "IamRamgarhia/All-In-One-Free-SEO-Tool",
+  "squirrelscan/squirrelscan",
+  "alipiry/astro-starter",
+  "codiume/orbit",
+  "MauCariApa-com/maucariapacom-church-starter",
+  "iannuttall/seo-graph",
+  "RelayStack/astro-seo-toolkit",
+  "thedaviddias/llms-txt-hub",
+  "AnswerDotAI/llms-txt",
+  "SecretiveShell/Awesome-llms-txt",
+  "firecrawl/llmstxt-generator",
+  "krish-adi/llmstxt-site",
+  "RehanSaeed/Schema.NET",
+  "karust/openserp",
+  "seyka-ai/yandex-tools-mcp",
+  "everyinfra/seo-skills",
+  "bojieyang/indexnow-action",
+  "BoxLab-Ltd/yandex-metrica-mcp",
+  "Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link",
+  "SiD3W4y/zelda-alttp-re",
+  "Taoviqinvicible/Tools-termux",
+  "vkamenar/implib-sdk",
+  "landy22granatt/Kumpulan-Script-Termux",
+  "seo-skills/seo-audit-skill",
   "betterlytics/betterlytics"
  ],
  "npm": [
@@ -1305,7 +1338,11 @@
   5201358,
   5215571,
   5222942,
-  5218786
+  5218786,
+  5224493,
+  5232848,
+  5225788,
+  5225221
  ],
  "rss": [
   "http://webmaster.yandex.ru/blog/webmater-update",
@@ -1455,6 +1492,8 @@
   "https://habr.com/ru/articles/1117760/?utm_campaign=1117760&amp;utm_source=habrahabr&amp;utm_medium=rss",
   "https://habr.com/ru/articles/1117732/?utm_campaign=1117732&amp;utm_source=habrahabr&amp;utm_medium=rss",
   "https://habr.com/ru/articles/1117170/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117170",
-  "https://habr.com/ru/articles/1116978/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116978"
+  "https://habr.com/ru/articles/1116978/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116978",
+  "https://habr.com/ru/articles/1116592/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1116592",
+  "https://habr.com/ru/articles/1117912/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1117912"
  ]
 }

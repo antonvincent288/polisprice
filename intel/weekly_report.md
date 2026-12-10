@@ -1,26 +1,7 @@
-# Еженедельный свод разведки — 2026-12-09
+# Еженедельный свод разведки — 2026-12-10
 
-Файлов за 7 дней: 31 | находок всего: 36
-Дедуп-реестр: devto: 49, hn: 12, npm: 20, repos: 1219, rss: 148
-
-## recon_2026-12-07.md
-# Разведка 2026-12-07
-
-## Прогон 20:08 UTC
-
-### GitHub
-
-- ★344 [squirrelscan/squirrelscan](https://github.com/squirrelscan/squirrelscan) — The website QA tool for your coding agent. 350+ audit rules across SEO, performance, security, accessibility and agent e · GitHub
-
-### dev.to
-
-- 2♥ [One nav bar, 38 versions: measuring a site I hand-wrote 75 times](https://dev.to/superfire/one-nav-bar-38-versions-measuring-a-site-i-hand-wrote-75-times-2e8j) · dev.to
-
-### SEO-хаб
-
-- [А сэкономил ли я на нейросетях? Разбор стоимости создания SaaS приложения](https://habr.com/ru/articles/1116462/?utm_campaign=1116462&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 32 | находок всего: 36
+Дедуп-реестр: devto: 53, hn: 12, npm: 20, repos: 1252, rss: 150
 
 ## recon_2026-12-08.md
 # Разведка 2026-12-08
@@ -46,5 +27,23 @@
 
 - 1♥ [Google SearchInject Research Targets Prompt Injection in AI Search](https://dev.to/alifar/google-searchinject-research-targets-prompt-injection-in-ai-search-5beb) · dev.to
 - 3♥ [What 8 real sites taught me about building a 32-point AI visibility (GEO) checker without an LLM](https://dev.to/enekfl0820/what-8-real-sites-taught-me-about-building-a-32-point-ai-visibility-geo-checker-without-an-llm-2nb7) · dev.to
+
+
+
+## recon_2026-12-10.md
+# Разведка 2026-12-10
+
+## Прогон 23:25 UTC
+
+### GitHub
+
+- ★138 [luka2chat/awesome-geo](https://github.com/luka2chat/awesome-geo) — 🚀 A curated list of awesome resources for Generative Engine Optimization (GEO) - optimizing content for AI search engine · GitHub
+
+### dev.to
+
+- 10♥ [Audi Alteram Partem: What Readers Asked Cernis to Do Next](https://dev.to/kenwalger/audi-alteram-partem-what-readers-asked-cernis-to-do-next-4ogi) · dev.to
+- 1♥ [New GEO Study Finds Citation Fixes Matter More Than Broad Rewrites](https://dev.to/alifar/new-geo-study-finds-citation-fixes-matter-more-than-broad-rewrites-41po) · dev.to
+- 1♥ [Google Search Console AI Click Data Shows Visibility Gains Are Not Replacing Lost Web Traffic](https://dev.to/alifar/google-search-console-ai-click-data-shows-visibility-gains-are-not-replacing-lost-web-traffic-4j1n) · dev.to
+- 1♥ [Why AI Recommends Different Brands in Different Languages](https://dev.to/alifar/why-ai-recommends-different-brands-in-different-languages-16m5) · dev.to
 
 
