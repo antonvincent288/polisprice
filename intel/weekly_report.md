@@ -1,22 +1,7 @@
-# Еженедельный свод разведки — 2026-12-10
+# Еженедельный свод разведки — 2026-12-11
 
-Файлов за 7 дней: 32 | находок всего: 36
-Дедуп-реестр: devto: 53, hn: 12, npm: 20, repos: 1252, rss: 150
-
-## recon_2026-12-08.md
-# Разведка 2026-12-08
-
-## Прогон 19:00 UTC
-
-### dev.to
-
-- 1♥ [OpenAI’s ChatGPT Business Hub Gives SMBs Control, Not Guaranteed Visibility](https://dev.to/alifar/openais-chatgpt-business-hub-gives-smbs-control-not-guaranteed-visibility-22gi) · dev.to
-
-### SEO-хаб
-
-- [GEO без иллюзий: какой текст цитируют нейросети и как измерить результат](https://habr.com/ru/companies/first/articles/1116832/?utm_campaign=1116832&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 33 | находок всего: 36
+Дедуп-реестр: devto: 55, hn: 12, npm: 20, repos: 1285, rss: 154
 
 ## recon_2026-12-09.md
 # Разведка 2026-12-09
@@ -45,5 +30,17 @@
 - 1♥ [New GEO Study Finds Citation Fixes Matter More Than Broad Rewrites](https://dev.to/alifar/new-geo-study-finds-citation-fixes-matter-more-than-broad-rewrites-41po) · dev.to
 - 1♥ [Google Search Console AI Click Data Shows Visibility Gains Are Not Replacing Lost Web Traffic](https://dev.to/alifar/google-search-console-ai-click-data-shows-visibility-gains-are-not-replacing-lost-web-traffic-4j1n) · dev.to
 - 1♥ [Why AI Recommends Different Brands in Different Languages](https://dev.to/alifar/why-ai-recommends-different-brands-in-different-languages-16m5) · dev.to
+
+
+
+## recon_2026-12-11.md
+# Разведка 2026-12-11
+
+## Прогон 23:53 UTC
+
+### dev.to
+
+- 4♥ [[Open Source Sharing] How I Automated Google Search Console Analysis to Rescue Buried Pages](https://dev.to/begoodtool/open-source-sharing-how-i-automated-google-search-console-analysis-to-rescue-buried-pages-f09) · dev.to
+- 2♥ [Cloudflare Will Share Page Insights Network-Wide for AI Discovery in 2027](https://dev.to/alifar/cloudflare-will-share-page-insights-network-wide-for-ai-discovery-in-2027-1i2o) · dev.to
 
 
