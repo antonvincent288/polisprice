@@ -1,25 +1,7 @@
-# Еженедельный свод разведки — 2026-12-15
+# Еженедельный свод разведки — 2026-12-16
 
-Файлов за 7 дней: 34 | находок всего: 37
-Дедуп-реестр: devto: 55, hn: 12, npm: 20, repos: 1379, rss: 160
-
-## recon_2026-12-10.md
-# Разведка 2026-12-10
-
-## Прогон 23:25 UTC
-
-### GitHub
-
-- ★138 [luka2chat/awesome-geo](https://github.com/luka2chat/awesome-geo) — 🚀 A curated list of awesome resources for Generative Engine Optimization (GEO) - optimizing content for AI search engine · GitHub
-
-### dev.to
-
-- 10♥ [Audi Alteram Partem: What Readers Asked Cernis to Do Next](https://dev.to/kenwalger/audi-alteram-partem-what-readers-asked-cernis-to-do-next-4ogi) · dev.to
-- 1♥ [New GEO Study Finds Citation Fixes Matter More Than Broad Rewrites](https://dev.to/alifar/new-geo-study-finds-citation-fixes-matter-more-than-broad-rewrites-41po) · dev.to
-- 1♥ [Google Search Console AI Click Data Shows Visibility Gains Are Not Replacing Lost Web Traffic](https://dev.to/alifar/google-search-console-ai-click-data-shows-visibility-gains-are-not-replacing-lost-web-traffic-4j1n) · dev.to
-- 1♥ [Why AI Recommends Different Brands in Different Languages](https://dev.to/alifar/why-ai-recommends-different-brands-in-different-languages-16m5) · dev.to
-
-
+Файлов за 7 дней: 35 | находок всего: 38
+Дедуп-реестр: devto: 55, hn: 12, npm: 20, repos: 1412, rss: 163
 
 ## recon_2026-12-11.md
 # Разведка 2026-12-11
@@ -45,5 +27,16 @@
 ### SEO-хаб
 
 - [Как найти в Метрике гостей из нейросетей, которые записались как «прямые заходы»](https://habr.com/ru/articles/1119512/?utm_campaign=1119512&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-16.md
+# Разведка 2026-12-16
+
+## Прогон 02:36 UTC
+
+### SEO-хаб
+
+- [62 000 вызовов спустя: чему нас научил MCP‑сервер для SEO и GEO](https://habr.com/ru/articles/1120518/?utm_campaign=1120518&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 
