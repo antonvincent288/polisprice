@@ -1,19 +1,7 @@
-# Еженедельный свод разведки — 2026-12-16
+# Еженедельный свод разведки — 2026-12-17
 
-Файлов за 7 дней: 35 | находок всего: 38
-Дедуп-реестр: devto: 55, hn: 12, npm: 20, repos: 1445, rss: 165
-
-## recon_2026-12-11.md
-# Разведка 2026-12-11
-
-## Прогон 23:53 UTC
-
-### dev.to
-
-- 4♥ [[Open Source Sharing] How I Automated Google Search Console Analysis to Rescue Buried Pages](https://dev.to/begoodtool/open-source-sharing-how-i-automated-google-search-console-analysis-to-rescue-buried-pages-f09) · dev.to
-- 2♥ [Cloudflare Will Share Page Insights Network-Wide for AI Discovery in 2027](https://dev.to/alifar/cloudflare-will-share-page-insights-network-wide-for-ai-discovery-in-2027-1i2o) · dev.to
-
-
+Файлов за 7 дней: 36 | находок всего: 38
+Дедуп-реестр: devto: 56, hn: 12, npm: 20, repos: 1478, rss: 169
 
 ## recon_2026-12-13.md
 # Разведка 2026-12-13
@@ -38,5 +26,16 @@
 ### SEO-хаб
 
 - [62 000 вызовов спустя: чему нас научил MCP‑сервер для SEO и GEO](https://habr.com/ru/articles/1120518/?utm_campaign=1120518&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-17.md
+# Разведка 2026-12-17
+
+## Прогон 13:42 UTC
+
+### dev.to
+
+- 1♥ [Google’s Share of Verified Bot Traffic Fell in 2026, Cloudflare Data Shows](https://dev.to/alifar/googles-share-of-verified-bot-traffic-fell-in-2026-cloudflare-data-shows-21ff) · dev.to
 
 
