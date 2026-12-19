@@ -1,22 +1,7 @@
-# Еженедельный свод разведки — 2026-12-18
+# Еженедельный свод разведки — 2026-12-19
 
-Файлов за 7 дней: 36 | находок всего: 38
-Дедуп-реестр: devto: 56, hn: 12, npm: 20, repos: 1511, rss: 171
-
-## recon_2026-12-13.md
-# Разведка 2026-12-13
-
-## Прогон 22:09 UTC
-
-### GitHub
-
-- ★865 [elmohq/elmo](https://github.com/elmohq/elmo) — Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claud · GitHub
-
-### SEO-хаб
-
-- [Как найти в Метрике гостей из нейросетей, которые записались как «прямые заходы»](https://habr.com/ru/articles/1119512/?utm_campaign=1119512&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 37 | находок всего: 38
+Дедуп-реестр: devto: 56, hn: 12, npm: 20, repos: 1545, rss: 172
 
 ## recon_2026-12-16.md
 # Разведка 2026-12-16
@@ -37,5 +22,16 @@
 ### dev.to
 
 - 1♥ [Google’s Share of Verified Bot Traffic Fell in 2026, Cloudflare Data Shows](https://dev.to/alifar/googles-share-of-verified-bot-traffic-fell-in-2026-cloudflare-data-shows-21ff) · dev.to
+
+
+
+## recon_2026-12-19.md
+# Разведка 2026-12-19
+
+## Прогон 12:43 UTC
+
+### GitHub
+
+- ★36 [Akxan/google-seo-mcp](https://github.com/Akxan/google-seo-mcp) — SEO & GEO MCP server for Claude Code, ChatGPT, Cursor, Codex and any AI agent: Google Search Console, Google Analytics 4 · GitHub
 
 
