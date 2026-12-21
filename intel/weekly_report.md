@@ -1,18 +1,7 @@
-# Еженедельный свод разведки — 2026-12-20
+# Еженедельный свод разведки — 2026-12-21
 
-Файлов за 7 дней: 38 | находок всего: 39
-Дедуп-реестр: devto: 60, hn: 12, npm: 20, repos: 1579, rss: 175
-
-## recon_2026-12-17.md
-# Разведка 2026-12-17
-
-## Прогон 13:42 UTC
-
-### dev.to
-
-- 1♥ [Google’s Share of Verified Bot Traffic Fell in 2026, Cloudflare Data Shows](https://dev.to/alifar/googles-share-of-verified-bot-traffic-fell-in-2026-cloudflare-data-shows-21ff) · dev.to
-
-
+Файлов за 7 дней: 39 | находок всего: 40
+Дедуп-реестр: devto: 63, hn: 12, npm: 20, repos: 1609, rss: 179
 
 ## recon_2026-12-19.md
 # Разведка 2026-12-19
@@ -40,5 +29,22 @@
 ### SEO-хаб
 
 - [Записки нейроманта №02. Насколько же проще стали SEO и GEO](https://habr.com/ru/articles/1122406/?utm_campaign=1122406&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-21.md
+# Разведка 2026-12-21
+
+## Прогон 16:02 UTC
+
+### dev.to
+
+- 0♥ [SparkToro Test Finds GA4 Missed Claude and Other Referral Sources](https://dev.to/alifar/sparktoro-test-finds-ga4-missed-claude-and-other-referral-sources-3oah) · dev.to
+- 2♥ [I rebuilt livebuilds.lol (and fixed some genuinely embarrassing bugs)](https://dev.to/rudolfblodstrupmoen/i-rebuilt-livebuildslol-and-fixed-some-genuinely-embarrassing-bugs-873) · dev.to
+- 5♥ [How We Cut an 8-Locale Next.js 15 Site from 2,033 to 1,060 URLs Without Breaking Hreflang](https://dev.to/goodesign/how-we-cut-an-8-locale-nextjs-15-site-from-2033-to-1060-urls-without-breaking-hreflang-151f) · dev.to
+
+### SEO-хаб
+
+- [Пять раз, когда мой Laravel-монолит на нейросетях спасли не промпты, а база из 90-х](https://habr.com/ru/articles/1122988/?utm_campaign=1122988&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 
