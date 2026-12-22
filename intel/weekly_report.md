@@ -1,18 +1,7 @@
-# Еженедельный свод разведки — 2026-12-21
+# Еженедельный свод разведки — 2026-12-22
 
-Файлов за 7 дней: 39 | находок всего: 40
-Дедуп-реестр: devto: 63, hn: 12, npm: 20, repos: 1609, rss: 179
-
-## recon_2026-12-19.md
-# Разведка 2026-12-19
-
-## Прогон 12:43 UTC
-
-### GitHub
-
-- ★36 [Akxan/google-seo-mcp](https://github.com/Akxan/google-seo-mcp) — SEO & GEO MCP server for Claude Code, ChatGPT, Cursor, Codex and any AI agent: Google Search Console, Google Analytics 4 · GitHub
-
-
+Файлов за 7 дней: 40 | находок всего: 41
+Дедуп-реестр: devto: 63, hn: 12, npm: 20, repos: 1644, rss: 186
 
 ## recon_2026-12-20.md
 # Разведка 2026-12-20
@@ -46,5 +35,16 @@
 ### SEO-хаб
 
 - [Пять раз, когда мой Laravel-монолит на нейросетях спасли не промпты, а база из 90-х](https://habr.com/ru/articles/1122988/?utm_campaign=1122988&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-22.md
+# Разведка 2026-12-22
+
+## Прогон 14:32 UTC
+
+### SEO-хаб
+
+- [Книга: «Поисковая оптимизация в эпоху LLM. AEO, GEO и SEO на практике»](https://habr.com/ru/companies/piter/articles/1121502/?utm_campaign=1121502&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 
