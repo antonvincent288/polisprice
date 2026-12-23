@@ -1643,6 +1643,41 @@
   "seo-skills/seo-audit-skill",
   "betterlytics/betterlytics",
   "cjsimon2/Divi5-ToolKit",
+  "Akxan/google-seo-mcp",
+  "izak-fisher/generative-engine-optimization-tools",
+  "yaojingang/GEORank",
+  "DavidHuji/Awesome-GEO",
+  "ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool",
+  "elmohq/elmo",
+  "seo-skills/seo-audit-skill",
+  "viasite/site-audit-seo",
+  "kemalai/FreeCrawl-SEO-Tool",
+  "IamRamgarhia/All-In-One-Free-SEO-Tool",
+  "squirrelscan/squirrelscan",
+  "alipiry/astro-starter",
+  "codiume/orbit",
+  "MauCariApa-com/maucariapacom-church-starter",
+  "iannuttall/seo-graph",
+  "SlashGordon/astro-seo-enforcer",
+  "thedaviddias/llms-txt-hub",
+  "AnswerDotAI/llms-txt",
+  "SecretiveShell/Awesome-llms-txt",
+  "firecrawl/llmstxt-generator",
+  "krish-adi/llmstxt-site",
+  "RehanSaeed/Schema.NET",
+  "everyinfra/seo-skills",
+  "karust/openserp",
+  "seyka-ai/yandex-tools-mcp",
+  "bojieyang/indexnow-action",
+  "BoxLab-Ltd/yandex-metrica-mcp",
+  "Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link",
+  "SiD3W4y/zelda-alttp-re",
+  "Taoviqinvicible/Tools-termux",
+  "vkamenar/implib-sdk",
+  "landy22granatt/Kumpulan-Script-Termux",
+  "seo-skills/seo-audit-skill",
+  "betterlytics/betterlytics",
+  "cjsimon2/Divi5-ToolKit",
   "Akxan/google-seo-mcp"
  ],
  "npm": [
@@ -1665,7 +1700,8 @@
   "n8n-nodes-hillcountrybots-seo-audit",
   "@kubohiroya/turbowarp-structured-data",
   "@kristijorgji/seo-audit",
-  "@nexpress/plugin-seo-audit"
+  "@nexpress/plugin-seo-audit",
+  "@its-thepoe/seo-audit"
  ],
  "hn": [
   "36587546",
@@ -1744,7 +1780,11 @@
   5265421,
   5264425,
   5274262,
-  5268064
+  5268064,
+  5342469,
+  5342010,
+  5331368,
+  5330288
  ],
  "rss": [
   "http://webmaster.yandex.ru/blog/webmater-update",
@@ -1932,6 +1972,8 @@
   "https://habr.com/ru/articles/1123544/?utm_campaign=1123544&amp;utm_source=habrahabr&amp;utm_medium=rss",
   "https://habr.com/ru/articles/1122538/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122538",
   "https://habr.com/ru/companies/redatlas/articles/1122314/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122314",
-  "https://habr.com/ru/articles/1121032/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121032"
+  "https://habr.com/ru/articles/1121032/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121032",
+  "https://habr.com/ru/articles/1123566/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123566",
+  "https://habr.com/ru/articles/1123336/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123336"
  ]
 }

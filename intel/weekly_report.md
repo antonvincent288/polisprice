@@ -1,25 +1,7 @@
-# Еженедельный свод разведки — 2026-12-22
+# Еженедельный свод разведки — 2026-12-23
 
-Файлов за 7 дней: 40 | находок всего: 41
-Дедуп-реестр: devto: 63, hn: 12, npm: 20, repos: 1644, rss: 186
-
-## recon_2026-12-20.md
-# Разведка 2026-12-20
-
-## Прогон 12:48 UTC
-
-### dev.to
-
-- 6♥ [Similarweb: 65% of U.S. Web Searches Ended Without an External Click in 2026](https://dev.to/alifar/similarweb-65-of-us-web-searches-ended-without-an-external-click-in-2026-149b) · dev.to
-- 1♥ [Claude’s Brand Recommendations Shift Across Languages and Prompt Criteria in Follow-Up Tests](https://dev.to/alifar/claudes-brand-recommendations-shift-across-languages-and-prompt-criteria-in-follow-up-tests-23ap) · dev.to
-- 0♥ [Google Adds AI Search Performance Reporting to GA4 and the Search Console API](https://dev.to/alifar/google-adds-ai-search-performance-reporting-to-ga4-and-the-search-console-api-2mdc) · dev.to
-- 0♥ [Android CrUX Analysis Finds Core Web Vitals Gap on Vibe-Coding Platforms](https://dev.to/alifar/android-crux-analysis-finds-core-web-vitals-gap-on-vibe-coding-platforms-49o) · dev.to
-
-### SEO-хаб
-
-- [Записки нейроманта №02. Насколько же проще стали SEO и GEO](https://habr.com/ru/articles/1122406/?utm_campaign=1122406&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 41 | находок всего: 41
+Дедуп-реестр: devto: 67, hn: 12, npm: 21, repos: 1679, rss: 188
 
 ## recon_2026-12-21.md
 # Разведка 2026-12-21
@@ -46,5 +28,23 @@
 ### SEO-хаб
 
 - [Книга: «Поисковая оптимизация в эпоху LLM. AEO, GEO и SEO на практике»](https://habr.com/ru/companies/piter/articles/1121502/?utm_campaign=1121502&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-23.md
+# Разведка 2026-12-23
+
+## Прогон 14:15 UTC
+
+### прочее
+
+- npm: [@its-thepoe/seo-audit](https://www.npmjs.com/package/@its-thepoe/seo-audit) — Agent Skill: seo-audit.
+
+### dev.to
+
+- 1♥ [Google’s Undocumented Search Console MCP Endpoint Can Report AI Feature Performance](https://dev.to/alifar/googles-undocumented-search-console-mcp-endpoint-can-report-ai-feature-performance-2i0k) · dev.to
+- 2♥ [How I Track Indexing Issues with a Search Console MCP Server](https://dev.to/jbobbink/how-i-track-indexing-issues-with-a-search-console-mcp-server-4d22) · dev.to
+- 2♥ [I built 275 free tools. Google sent me 90 clicks.](https://dev.to/tuloin/i-built-275-free-tools-google-sent-me-90-clicks-2j6b) · dev.to
+- 1♥ [How I statically prerendered 46 bilingual e-commerce routes on a Vite SPA without adding SSR](https://dev.to/hatimmakki/how-i-statically-prerendered-46-bilingual-e-commerce-routes-on-a-vite-spa-without-adding-ssr-1cf8) · dev.to
 
 
