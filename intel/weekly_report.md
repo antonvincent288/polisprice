@@ -1,18 +1,7 @@
-# Еженедельный свод разведки — 2026-12-24
+# Еженедельный свод разведки — 2026-12-25
 
-Файлов за 7 дней: 42 | находок всего: 42
-Дедуп-реестр: devto: 69, hn: 12, npm: 21, repos: 1714, rss: 192
-
-## recon_2026-12-22.md
-# Разведка 2026-12-22
-
-## Прогон 14:32 UTC
-
-### SEO-хаб
-
-- [Книга: «Поисковая оптимизация в эпоху LLM. AEO, GEO и SEO на практике»](https://habr.com/ru/companies/piter/articles/1121502/?utm_campaign=1121502&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 43 | находок всего: 42
+Дедуп-реестр: devto: 71, hn: 12, npm: 21, repos: 1749, rss: 193
 
 ## recon_2026-12-23.md
 # Разведка 2026-12-23
@@ -45,5 +34,17 @@
 ### SEO-хаб
 
 - [Я проверил ответ нейросети — она сослалась на нашу статью, назвала шесть конкурентов и пропустила нас](https://habr.com/ru/articles/1124510/?utm_campaign=1124510&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-25.md
+# Разведка 2026-12-25
+
+## Прогон 14:15 UTC
+
+### dev.to
+
+- 3♥ [How I Find Weak Titles with My Own CTR Curve and a Search Console MCP Server](https://dev.to/jbobbink/how-i-find-weak-titles-with-my-own-ctr-curve-and-a-search-console-mcp-server-24in) · dev.to
+- 2♥ [Modelling messy menu data: what a cake slice taught me about schemas](https://dev.to/georgebrooks/modelling-messy-menu-data-what-a-cake-slice-taught-me-about-schemas-kcj) · dev.to
 
 
