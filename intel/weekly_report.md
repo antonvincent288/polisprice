@@ -1,25 +1,7 @@
-# Еженедельный свод разведки — 2026-12-25
+# Еженедельный свод разведки — 2026-12-26
 
-Файлов за 7 дней: 43 | находок всего: 42
-Дедуп-реестр: devto: 71, hn: 12, npm: 21, repos: 1749, rss: 193
-
-## recon_2026-12-23.md
-# Разведка 2026-12-23
-
-## Прогон 14:15 UTC
-
-### прочее
-
-- npm: [@its-thepoe/seo-audit](https://www.npmjs.com/package/@its-thepoe/seo-audit) — Agent Skill: seo-audit.
-
-### dev.to
-
-- 1♥ [Google’s Undocumented Search Console MCP Endpoint Can Report AI Feature Performance](https://dev.to/alifar/googles-undocumented-search-console-mcp-endpoint-can-report-ai-feature-performance-2i0k) · dev.to
-- 2♥ [How I Track Indexing Issues with a Search Console MCP Server](https://dev.to/jbobbink/how-i-track-indexing-issues-with-a-search-console-mcp-server-4d22) · dev.to
-- 2♥ [I built 275 free tools. Google sent me 90 clicks.](https://dev.to/tuloin/i-built-275-free-tools-google-sent-me-90-clicks-2j6b) · dev.to
-- 1♥ [How I statically prerendered 46 bilingual e-commerce routes on a Vite SPA without adding SSR](https://dev.to/hatimmakki/how-i-statically-prerendered-46-bilingual-e-commerce-routes-on-a-vite-spa-without-adding-ssr-1cf8) · dev.to
-
-
+Файлов за 7 дней: 44 | находок всего: 42
+Дедуп-реестр: devto: 71, hn: 12, npm: 21, repos: 1784, rss: 194
 
 ## recon_2026-12-24.md
 # Разведка 2026-12-24
@@ -46,5 +28,16 @@
 
 - 3♥ [How I Find Weak Titles with My Own CTR Curve and a Search Console MCP Server](https://dev.to/jbobbink/how-i-find-weak-titles-with-my-own-ctr-curve-and-a-search-console-mcp-server-24in) · dev.to
 - 2♥ [Modelling messy menu data: what a cake slice taught me about schemas](https://dev.to/georgebrooks/modelling-messy-menu-data-what-a-cake-slice-taught-me-about-schemas-kcj) · dev.to
+
+
+
+## recon_2026-12-26.md
+# Разведка 2026-12-26
+
+## Прогон 13:39 UTC
+
+### GitHub
+
+- ★110 [AkashPriyadarshii/jev-seo](https://github.com/AkashPriyadarshii/jev-seo) — Free Rust SEO and GEO toolkit powered by TypeSafe Jev: 58-rule audits, site crawls, AI citation checks, rank drift, CI g · GitHub
 
 
