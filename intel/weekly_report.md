@@ -1,23 +1,7 @@
-# Еженедельный свод разведки — 2026-12-26
+# Еженедельный свод разведки — 2026-12-27
 
-Файлов за 7 дней: 44 | находок всего: 42
-Дедуп-реестр: devto: 71, hn: 12, npm: 21, repos: 1784, rss: 194
-
-## recon_2026-12-24.md
-# Разведка 2026-12-24
-
-## Прогон 14:18 UTC
-
-### dev.to
-
-- 2♥ [WordPress 7.2 Random Redirects: What Site Owners Should Check](https://dev.to/alifar/wordpress-72-random-redirects-what-site-owners-should-check-36ce) · dev.to
-- 3♥ [I let an LLM write 147 blog posts for my free tool. Google stopped crawling it.](https://dev.to/okutan/i-let-an-llm-write-147-blog-posts-for-my-free-tool-google-stopped-crawling-it-4p3i) · dev.to
-
-### SEO-хаб
-
-- [Я проверил ответ нейросети — она сослалась на нашу статью, назвала шесть конкурентов и пропустила нас](https://habr.com/ru/articles/1124510/?utm_campaign=1124510&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 45 | находок всего: 44
+Дедуп-реестр: devto: 73, hn: 12, npm: 21, repos: 1803, rss: 198
 
 ## recon_2026-12-25.md
 # Разведка 2026-12-25
@@ -39,5 +23,22 @@
 ### GitHub
 
 - ★110 [AkashPriyadarshii/jev-seo](https://github.com/AkashPriyadarshii/jev-seo) — Free Rust SEO and GEO toolkit powered by TypeSafe Jev: 58-rule audits, site crawls, AI citation checks, rank drift, CI g · GitHub
+
+
+
+## recon_2026-12-27.md
+# Разведка 2026-12-27
+
+## Прогон 13:53 UTC
+
+### dev.to
+
+- 4♥ [Making AI SEO audits reproducible: evidence files, a scripted score and a CI gate](https://dev.to/mario/making-ai-seo-audits-reproducible-evidence-files-a-scripted-score-and-a-ci-gate-3el5) · dev.to
+- 0♥ [Is Your Website Visible to AI Search? I Built a Tool to Check](https://dev.to/rinshid/is-your-website-visible-to-ai-search-i-built-a-tool-to-check-20a3) · dev.to
+
+### SEO-хаб
+
+- [6 недель SEO и GEO на новом сайте: Cloudflare, AI‑боты, Яндекс и итоги 2026](https://habr.com/ru/articles/1125516/?utm_campaign=1125516&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+- [Видимость в ответах LLM: как модель находит источники и что считать попаданием](https://habr.com/ru/articles/1125512/?utm_campaign=1125512&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 

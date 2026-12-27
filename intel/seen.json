@@ -1783,6 +1783,25 @@
   "seo-skills/seo-audit-skill",
   "betterlytics/betterlytics",
   "cjsimon2/Divi5-ToolKit",
+  "Akxan/google-seo-mcp",
+  "alipiry/astro-starter",
+  "codiume/orbit",
+  "MauCariApa-com/maucariapacom-church-starter",
+  "iannuttall/seo-graph",
+  "SlashGordon/astro-seo-enforcer",
+  "thedaviddias/llms-txt-hub",
+  "AnswerDotAI/llms-txt",
+  "SecretiveShell/Awesome-llms-txt",
+  "firecrawl/llmstxt-generator",
+  "krish-adi/llmstxt-site",
+  "Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link",
+  "SiD3W4y/zelda-alttp-re",
+  "Taoviqinvicible/Tools-termux",
+  "vkamenar/implib-sdk",
+  "landy22granatt/Kumpulan-Script-Termux",
+  "seo-skills/seo-audit-skill",
+  "betterlytics/betterlytics",
+  "cjsimon2/Divi5-ToolKit",
   "Akxan/google-seo-mcp"
  ],
  "npm": [
@@ -1893,7 +1912,9 @@
   5352389,
   5349545,
   5347631,
-  5312701
+  5312701,
+  5370482,
+  5338017
  ],
  "rss": [
   "http://webmaster.yandex.ru/blog/webmater-update",
@@ -2089,6 +2110,10 @@
   "https://habr.com/ru/articles/1123078/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123078",
   "https://habr.com/ru/articles/1122544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1122544",
   "https://habr.com/ru/companies/ruvds/articles/1123470/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123470",
-  "https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948"
+  "https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948",
+  "https://habr.com/ru/articles/1125516/?utm_campaign=1125516&amp;utm_source=habrahabr&amp;utm_medium=rss",
+  "https://habr.com/ru/articles/1125512/?utm_campaign=1125512&amp;utm_source=habrahabr&amp;utm_medium=rss",
+  "https://habr.com/ru/companies/ruvds/articles/1121716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121716",
+  "https://habr.com/ru/articles/1123836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123836"
  ]
 }
