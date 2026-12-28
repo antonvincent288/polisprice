@@ -1,19 +1,7 @@
-# Еженедельный свод разведки — 2026-12-27
+# Еженедельный свод разведки — 2026-12-28
 
-Файлов за 7 дней: 45 | находок всего: 44
-Дедуп-реестр: devto: 73, hn: 12, npm: 21, repos: 1803, rss: 198
-
-## recon_2026-12-25.md
-# Разведка 2026-12-25
-
-## Прогон 14:15 UTC
-
-### dev.to
-
-- 3♥ [How I Find Weak Titles with My Own CTR Curve and a Search Console MCP Server](https://dev.to/jbobbink/how-i-find-weak-titles-with-my-own-ctr-curve-and-a-search-console-mcp-server-24in) · dev.to
-- 2♥ [Modelling messy menu data: what a cake slice taught me about schemas](https://dev.to/georgebrooks/modelling-messy-menu-data-what-a-cake-slice-taught-me-about-schemas-kcj) · dev.to
-
-
+Файлов за 7 дней: 46 | находок всего: 44
+Дедуп-реестр: devto: 76, hn: 12, npm: 21, repos: 1832, rss: 204
 
 ## recon_2026-12-26.md
 # Разведка 2026-12-26
@@ -40,5 +28,18 @@
 
 - [6 недель SEO и GEO на новом сайте: Cloudflare, AI‑боты, Яндекс и итоги 2026](https://habr.com/ru/articles/1125516/?utm_campaign=1125516&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 - [Видимость в ответах LLM: как модель находит источники и что считать попаданием](https://habr.com/ru/articles/1125512/?utm_campaign=1125512&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+
+
+
+## recon_2026-12-28.md
+# Разведка 2026-12-28
+
+## Прогон 17:11 UTC
+
+### dev.to
+
+- 1♥ [Google Details Query Classification Behind Merchant Center AI Insights](https://dev.to/alifar/google-details-query-classification-behind-merchant-center-ai-insights-1ecp) · dev.to
+- 1♥ [Fender Returns AI Shopping-Agent Files to Shopify Defaults After Prompt-Injection Accusation](https://dev.to/alifar/fender-returns-ai-shopping-agent-files-to-shopify-defaults-after-prompt-injection-accusation-18ce) · dev.to
+- 3♥ [llms.txt missing on 70/100 local sites. Google ignores it. Robots, sitemaps and schema do different jobs](https://dev.to/juanauriti/llmstxt-missing-on-70100-local-sites-google-ignores-it-robots-sitemaps-and-schema-do-different-2hpf) · dev.to
 
 

@@ -1802,6 +1802,35 @@
   "seo-skills/seo-audit-skill",
   "betterlytics/betterlytics",
   "cjsimon2/Divi5-ToolKit",
+  "Akxan/google-seo-mcp",
+  "izak-fisher/generative-engine-optimization-tools",
+  "yaojingang/GEORank",
+  "DavidHuji/Awesome-GEO",
+  "ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool",
+  "elmohq/elmo",
+  "seo-skills/seo-audit-skill",
+  "IamRamgarhia/All-In-One-Free-SEO-Tool",
+  "kemalai/FreeCrawl-SEO-Tool",
+  "squirrelscan/squirrelscan",
+  "AkashPriyadarshii/jev-seo",
+  "alipiry/astro-starter",
+  "codiume/orbit",
+  "MauCariApa-com/maucariapacom-church-starter",
+  "iannuttall/seo-graph",
+  "SlashGordon/astro-seo-enforcer",
+  "thedaviddias/llms-txt-hub",
+  "AnswerDotAI/llms-txt",
+  "SecretiveShell/Awesome-llms-txt",
+  "firecrawl/llmstxt-generator",
+  "krish-adi/llmstxt-site",
+  "Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link",
+  "SiD3W4y/zelda-alttp-re",
+  "Taoviqinvicible/Tools-termux",
+  "vkamenar/implib-sdk",
+  "landy22granatt/Kumpulan-Script-Termux",
+  "seo-skills/seo-audit-skill",
+  "betterlytics/betterlytics",
+  "cjsimon2/Divi5-ToolKit",
   "Akxan/google-seo-mcp"
  ],
  "npm": [
@@ -1914,7 +1943,10 @@
   5347631,
   5312701,
   5370482,
-  5338017
+  5338017,
+  5393690,
+  5385729,
+  5385291
  ],
  "rss": [
   "http://webmaster.yandex.ru/blog/webmater-update",
@@ -2114,6 +2146,12 @@
   "https://habr.com/ru/articles/1125516/?utm_campaign=1125516&amp;utm_source=habrahabr&amp;utm_medium=rss",
   "https://habr.com/ru/articles/1125512/?utm_campaign=1125512&amp;utm_source=habrahabr&amp;utm_medium=rss",
   "https://habr.com/ru/companies/ruvds/articles/1121716/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121716",
-  "https://habr.com/ru/articles/1123836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123836"
+  "https://habr.com/ru/articles/1123836/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1123836",
+  "https://habr.com/ru/articles/1125664/?utm_campaign=1125664&amp;utm_source=habrahabr&amp;utm_medium=rss",
+  "https://habr.com/ru/articles/1125786/?utm_campaign=1125786&amp;utm_source=habrahabr&amp;utm_medium=rss",
+  "https://habr.com/ru/articles/1125696/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125696",
+  "https://habr.com/ru/articles/1125530/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125530",
+  "https://habr.com/ru/articles/1124934/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124934",
+  "https://habr.com/ru/articles/1125504/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125504"
  ]
 }
