@@ -1831,6 +1831,41 @@
   "seo-skills/seo-audit-skill",
   "betterlytics/betterlytics",
   "cjsimon2/Divi5-ToolKit",
+  "Akxan/google-seo-mcp",
+  "izak-fisher/generative-engine-optimization-tools",
+  "yaojingang/GEORank",
+  "DavidHuji/Awesome-GEO",
+  "ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool",
+  "elmohq/elmo",
+  "seo-skills/seo-audit-skill",
+  "IamRamgarhia/All-In-One-Free-SEO-Tool",
+  "kemalai/FreeCrawl-SEO-Tool",
+  "squirrelscan/squirrelscan",
+  "AkashPriyadarshii/jev-seo",
+  "alipiry/astro-starter",
+  "codiume/orbit",
+  "MauCariApa-com/maucariapacom-church-starter",
+  "iannuttall/seo-graph",
+  "SlashGordon/astro-seo-enforcer",
+  "thedaviddias/llms-txt-hub",
+  "AnswerDotAI/llms-txt",
+  "SecretiveShell/Awesome-llms-txt",
+  "firecrawl/llmstxt-generator",
+  "krish-adi/llmstxt-site",
+  "RehanSaeed/Schema.NET",
+  "everyinfra/seo-skills",
+  "karust/openserp",
+  "seyka-ai/yandex-tools-mcp",
+  "bojieyang/indexnow-action",
+  "BoxLab-Ltd/yandex-metrica-mcp",
+  "Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link",
+  "SiD3W4y/zelda-alttp-re",
+  "Taoviqinvicible/Tools-termux",
+  "vkamenar/implib-sdk",
+  "landy22granatt/Kumpulan-Script-Termux",
+  "seo-skills/seo-audit-skill",
+  "betterlytics/betterlytics",
+  "cjsimon2/Divi5-ToolKit",
   "Akxan/google-seo-mcp"
  ],
  "npm": [
@@ -1854,7 +1889,8 @@
   "@kubohiroya/turbowarp-structured-data",
   "@kristijorgji/seo-audit",
   "@nexpress/plugin-seo-audit",
-  "@its-thepoe/seo-audit"
+  "@its-thepoe/seo-audit",
+  "@davo20019/seo-audit"
  ],
  "hn": [
   "36587546",
@@ -1946,7 +1982,9 @@
   5338017,
   5393690,
   5385729,
-  5385291
+  5385291,
+  5353010,
+  5358908
  ],
  "rss": [
   "http://webmaster.yandex.ru/blog/webmater-update",
@@ -2152,6 +2190,9 @@
   "https://habr.com/ru/articles/1125696/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125696",
   "https://habr.com/ru/articles/1125530/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125530",
   "https://habr.com/ru/articles/1124934/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124934",
-  "https://habr.com/ru/articles/1125504/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125504"
+  "https://habr.com/ru/articles/1125504/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125504",
+  "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+  "https://habr.com/ru/articles/1126400/?utm_campaign=1126400&amp;utm_source=habrahabr&amp;utm_medium=rss",
+  "https://habr.com/ru/articles/1125872/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1125872"
  ]
 }
