@@ -1,24 +1,7 @@
-# Еженедельный свод разведки — 2026-12-29
+# Еженедельный свод разведки — 2026-12-30
 
-Файлов за 7 дней: 47 | находок всего: 44
-Дедуп-реестр: devto: 78, hn: 12, npm: 22, repos: 1867, rss: 207
-
-## recon_2026-12-27.md
-# Разведка 2026-12-27
-
-## Прогон 13:53 UTC
-
-### dev.to
-
-- 4♥ [Making AI SEO audits reproducible: evidence files, a scripted score and a CI gate](https://dev.to/mario/making-ai-seo-audits-reproducible-evidence-files-a-scripted-score-and-a-ci-gate-3el5) · dev.to
-- 0♥ [Is Your Website Visible to AI Search? I Built a Tool to Check](https://dev.to/rinshid/is-your-website-visible-to-ai-search-i-built-a-tool-to-check-20a3) · dev.to
-
-### SEO-хаб
-
-- [6 недель SEO и GEO на новом сайте: Cloudflare, AI‑боты, Яндекс и итоги 2026](https://habr.com/ru/articles/1125516/?utm_campaign=1125516&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-- [Видимость в ответах LLM: как модель находит источники и что считать попаданием](https://habr.com/ru/articles/1125512/?utm_campaign=1125512&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
-
-
+Файлов за 7 дней: 48 | находок всего: 46
+Дедуп-реестр: devto: 78, hn: 12, npm: 22, repos: 1902, rss: 211
 
 ## recon_2026-12-28.md
 # Разведка 2026-12-28
@@ -46,5 +29,17 @@
 
 - 8♥ [ChatGPT Citations Per Answer Fell 55% as Brand Mentions Rose in HubSpot Data](https://dev.to/alifar/chatgpt-citations-per-answer-fell-55-as-brand-mentions-rose-in-hubspot-data-3j5h) · dev.to
 - 0♥ [Study Finds Similar AI Brand Visibility Can Mask Differences in Sentiment](https://dev.to/alifar/study-finds-similar-ai-brand-visibility-can-mask-differences-in-sentiment-1pmc) · dev.to
+
+
+
+## recon_2026-12-30.md
+# Разведка 2026-12-30
+
+## Прогон 14:41 UTC
+
+### SEO-хаб
+
+- [Получил доступ к Яндекс Фьюжн. SEO он не убил, он сам еще не решил, кого показывать](https://habr.com/ru/articles/1126928/?utm_campaign=1126928&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
+- [Собрал SaaS сервис-индексатор на нейросетях, а потом спасал прод по инфе из 90-х](https://habr.com/ru/articles/1126772/?utm_campaign=1126772&amp;utm_source=habrahabr&amp;utm_medium=rss) · Habr · SEO-хаб
 
 
