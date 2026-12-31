@@ -1901,6 +1901,41 @@
   "seo-skills/seo-audit-skill",
   "betterlytics/betterlytics",
   "cjsimon2/Divi5-ToolKit",
+  "Akxan/google-seo-mcp",
+  "izak-fisher/generative-engine-optimization-tools",
+  "yaojingang/GEORank",
+  "DavidHuji/Awesome-GEO",
+  "ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool",
+  "elmohq/elmo",
+  "seo-skills/seo-audit-skill",
+  "IamRamgarhia/All-In-One-Free-SEO-Tool",
+  "kemalai/FreeCrawl-SEO-Tool",
+  "squirrelscan/squirrelscan",
+  "AkashPriyadarshii/jev-seo",
+  "alipiry/astro-starter",
+  "codiume/orbit",
+  "MauCariApa-com/maucariapacom-church-starter",
+  "iannuttall/seo-graph",
+  "SlashGordon/astro-seo-enforcer",
+  "thedaviddias/llms-txt-hub",
+  "AnswerDotAI/llms-txt",
+  "SecretiveShell/Awesome-llms-txt",
+  "firecrawl/llmstxt-generator",
+  "krish-adi/llmstxt-site",
+  "RehanSaeed/Schema.NET",
+  "everyinfra/seo-skills",
+  "karust/openserp",
+  "seyka-ai/yandex-tools-mcp",
+  "bojieyang/indexnow-action",
+  "BoxLab-Ltd/yandex-metrica-mcp",
+  "Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link",
+  "SiD3W4y/zelda-alttp-re",
+  "Taoviqinvicible/Tools-termux",
+  "vkamenar/implib-sdk",
+  "landy22granatt/Kumpulan-Script-Termux",
+  "seo-skills/seo-audit-skill",
+  "betterlytics/betterlytics",
+  "cjsimon2/Divi5-ToolKit",
   "Akxan/google-seo-mcp"
  ],
  "npm": [
@@ -2019,7 +2054,8 @@
   5385729,
   5385291,
   5353010,
-  5358908
+  5358908,
+  5422724
  ],
  "rss": [
   "http://webmaster.yandex.ru/blog/webmater-update",
@@ -2232,6 +2268,7 @@
   "http://webmaster.yandex.ru/blog/webmaster-update-2",
   "https://habr.com/ru/articles/1126928/?utm_campaign=1126928&amp;utm_source=habrahabr&amp;utm_medium=rss",
   "https://habr.com/ru/articles/1126772/?utm_campaign=1126772&amp;utm_source=habrahabr&amp;utm_medium=rss",
-  "https://habr.com/ru/articles/1126346/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126346"
+  "https://habr.com/ru/articles/1126346/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1126346",
+  "https://habr.com/ru/companies/ruvds/articles/1121754/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1121754"
  ]
 }
