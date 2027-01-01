@@ -1,23 +1,7 @@
-# Еженедельный свод разведки — 2026-12-31
+# Еженедельный свод разведки — 2027-01-01
 
-Файлов за 7 дней: 49 | находок всего: 46
-Дедуп-реестр: devto: 79, hn: 12, npm: 22, repos: 1937, rss: 212
-
-## recon_2026-12-29.md
-# Разведка 2026-12-29
-
-## Прогон 15:23 UTC
-
-### прочее
-
-- npm: [@davo20019/seo-audit](https://www.npmjs.com/package/@davo20019/seo-audit) — Crawl-based SEO audit CLI with JS rendering, JSON-LD validation, CrUX field data, sitemap walking, HTML/PDF reports, and
-
-### dev.to
-
-- 8♥ [ChatGPT Citations Per Answer Fell 55% as Brand Mentions Rose in HubSpot Data](https://dev.to/alifar/chatgpt-citations-per-answer-fell-55-as-brand-mentions-rose-in-hubspot-data-3j5h) · dev.to
-- 0♥ [Study Finds Similar AI Brand Visibility Can Mask Differences in Sentiment](https://dev.to/alifar/study-finds-similar-ai-brand-visibility-can-mask-differences-in-sentiment-1pmc) · dev.to
-
-
+Файлов за 7 дней: 50 | находок всего: 46
+Дедуп-реестр: devto: 80, hn: 12, npm: 22, repos: 1972, rss: 214
 
 ## recon_2026-12-30.md
 # Разведка 2026-12-30
@@ -39,5 +23,16 @@
 ### dev.to
 
 - 5♥ [Claude SEO: a free SEO audit team inside Claude Code](https://dev.to/alexr/claude-seo-a-free-seo-audit-team-inside-claude-code-18f9) · dev.to
+
+
+
+## recon_2027-01-01.md
+# Разведка 2027-01-01
+
+## Прогон 15:19 UTC
+
+### dev.to
+
+- 1♥ [Google's AI Called It the Best, Then Linked to Its Competitors. So I Checked 58 Dev Tools](https://dev.to/thenomadevel/googles-ai-called-it-the-best-then-linked-to-its-competitors-so-i-checked-58-dev-tools-47nf) · dev.to
 
 
